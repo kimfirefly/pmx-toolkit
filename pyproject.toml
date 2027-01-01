@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmx-toolkit"
+version = "0.1.0"
+description = "Pure-Python PMX binary parser and geometric measurement utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "kimfirefly" }]
+dependencies = []
+
+[project.scripts]
+pmx-toolkit = "pmx_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pmx_toolkit*"]
